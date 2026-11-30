@@ -1,8 +1,13 @@
 {
  "issue_utc": "2026-11-30T21:17:00+00:00",
- "ran_at_utc": "2026-11-30T21:20:26+00:00",
+ "ran_at_utc": "2026-11-30T21:29:33+00:00",
  "trained_at": "2026-11-22 15:51:10+00:00",
  "errors": {},
- "new_forecasts": 34,
- "already_issued": []
+ "new_forecasts": 0,
+ "already_issued": [
+  "DUK",
+  "FPL",
+  "SOCO",
+  "TVA"
+ ]
 }
