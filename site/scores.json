@@ -3,50 +3,50 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 118,
+     "hours_scored": 120,
      "days": 7,
-     "mae_M3": 793.1102,
-     "mae_B4b": 828.9881,
-     "mae_da": 882.3814,
-     "skill_vs_trick2": 0.0433,
-     "skill_vs_utility": 0.1012,
-     "cover90": 0.5678,
-     "cover50": 0.322
+     "mae_M3": 787.2567,
+     "mae_B4b": 824.9775,
+     "mae_da": 869.425,
+     "skill_vs_trick2": 0.0457,
+     "skill_vs_utility": 0.0945,
+     "cover90": 0.5583,
+     "cover50": 0.3167
     },
     "all hours": {
-     "hours_scored": 172,
+     "hours_scored": 175,
      "days": 7,
-     "mae_M3": 761.2552,
-     "mae_B4b": 810.1407,
-     "mae_da": 800.3779,
-     "skill_vs_trick2": 0.0603,
-     "skill_vs_utility": 0.0489,
-     "cover90": 0.564,
-     "cover50": 0.343
+     "mae_M3": 754.7091,
+     "mae_B4b": 804.1389,
+     "mae_da": 788.4571,
+     "skill_vs_trick2": 0.0615,
+     "skill_vs_utility": 0.0428,
+     "cover90": 0.56,
+     "cover50": 0.3371
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 118,
+     "hours_scored": 120,
      "days": 7,
-     "mae_M3": 793.1102,
-     "mae_B4b": 828.9881,
-     "mae_da": 882.3814,
-     "skill_vs_trick2": 0.0433,
-     "skill_vs_utility": 0.1012,
-     "cover90": 0.5678,
-     "cover50": 0.322
+     "mae_M3": 787.2567,
+     "mae_B4b": 824.9775,
+     "mae_da": 869.425,
+     "skill_vs_trick2": 0.0457,
+     "skill_vs_utility": 0.0945,
+     "cover90": 0.5583,
+     "cover50": 0.3167
     },
     "all hours": {
-     "hours_scored": 172,
+     "hours_scored": 175,
      "days": 7,
-     "mae_M3": 761.2552,
-     "mae_B4b": 810.1407,
-     "mae_da": 800.3779,
-     "skill_vs_trick2": 0.0603,
-     "skill_vs_utility": 0.0489,
-     "cover90": 0.564,
-     "cover50": 0.343
+     "mae_M3": 754.7091,
+     "mae_B4b": 804.1389,
+     "mae_da": 788.4571,
+     "skill_vs_trick2": 0.0615,
+     "skill_vs_utility": 0.0428,
+     "cover90": 0.56,
+     "cover50": 0.3371
     }
    }
   },
@@ -83,50 +83,50 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 124,
+     "hours_scored": 126,
      "days": 7,
-     "mae_M3": 356.5202,
-     "mae_B4b": 402.6339,
-     "mae_da": 436.629,
-     "skill_vs_trick2": 0.1145,
-     "skill_vs_utility": 0.1835,
-     "cover90": 0.8145,
-     "cover50": 0.3629
+     "mae_M3": 353.4206,
+     "mae_B4b": 398.3952,
+     "mae_da": 434.8889,
+     "skill_vs_trick2": 0.1129,
+     "skill_vs_utility": 0.1873,
+     "cover90": 0.8095,
+     "cover50": 0.3571
     },
     "all hours": {
-     "hours_scored": 184,
+     "hours_scored": 187,
      "days": 7,
-     "mae_M3": 347.6255,
-     "mae_B4b": 394.2288,
-     "mae_da": 425.6196,
-     "skill_vs_trick2": 0.1182,
-     "skill_vs_utility": 0.1832,
-     "cover90": 0.8261,
-     "cover50": 0.337
+     "mae_M3": 346.8508,
+     "mae_B4b": 391.9898,
+     "mae_da": 424.0321,
+     "skill_vs_trick2": 0.1152,
+     "skill_vs_utility": 0.182,
+     "cover90": 0.8182,
+     "cover50": 0.3316
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 124,
+     "hours_scored": 126,
      "days": 7,
-     "mae_M3": 356.5202,
-     "mae_B4b": 402.6339,
-     "mae_da": 436.629,
-     "skill_vs_trick2": 0.1145,
-     "skill_vs_utility": 0.1835,
-     "cover90": 0.8145,
-     "cover50": 0.3629
+     "mae_M3": 353.4206,
+     "mae_B4b": 398.3952,
+     "mae_da": 434.8889,
+     "skill_vs_trick2": 0.1129,
+     "skill_vs_utility": 0.1873,
+     "cover90": 0.8095,
+     "cover50": 0.3571
     },
     "all hours": {
-     "hours_scored": 184,
+     "hours_scored": 187,
      "days": 7,
-     "mae_M3": 347.6255,
-     "mae_B4b": 394.2288,
-     "mae_da": 425.6196,
-     "skill_vs_trick2": 0.1182,
-     "skill_vs_utility": 0.1832,
-     "cover90": 0.8261,
-     "cover50": 0.337
+     "mae_M3": 346.8508,
+     "mae_B4b": 391.9898,
+     "mae_da": 424.0321,
+     "skill_vs_trick2": 0.1152,
+     "skill_vs_utility": 0.182,
+     "cover90": 0.8182,
+     "cover50": 0.3316
     }
    }
   },
@@ -163,50 +163,50 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 114,
+     "hours_scored": 116,
      "days": 8,
-     "mae_M3": 170.9886,
-     "mae_B4b": 214.9939,
-     "mae_da": 253.3947,
-     "skill_vs_trick2": 0.2047,
-     "skill_vs_utility": 0.3252,
-     "cover90": 0.8772,
-     "cover50": 0.5175
+     "mae_M3": 171.581,
+     "mae_B4b": 209.1483,
+     "mae_da": 248.3879,
+     "skill_vs_trick2": 0.1796,
+     "skill_vs_utility": 0.3092,
+     "cover90": 0.8793,
+     "cover50": 0.5172
     },
     "all hours": {
-     "hours_scored": 163,
+     "hours_scored": 166,
      "days": 8,
-     "mae_M3": 168.7264,
-     "mae_B4b": 210.7123,
-     "mae_da": 235.4908,
-     "skill_vs_trick2": 0.1993,
-     "skill_vs_utility": 0.2835,
-     "cover90": 0.865,
-     "cover50": 0.5276
+     "mae_M3": 168.688,
+     "mae_B4b": 205.553,
+     "mae_da": 229.6867,
+     "skill_vs_trick2": 0.1793,
+     "skill_vs_utility": 0.2656,
+     "cover90": 0.8675,
+     "cover50": 0.5361
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 114,
+     "hours_scored": 116,
      "days": 8,
-     "mae_M3": 170.9886,
-     "mae_B4b": 214.9939,
-     "mae_da": 253.3947,
-     "skill_vs_trick2": 0.2047,
-     "skill_vs_utility": 0.3252,
-     "cover90": 0.8772,
-     "cover50": 0.5175
+     "mae_M3": 171.581,
+     "mae_B4b": 209.1483,
+     "mae_da": 248.3879,
+     "skill_vs_trick2": 0.1796,
+     "skill_vs_utility": 0.3092,
+     "cover90": 0.8793,
+     "cover50": 0.5172
     },
     "all hours": {
-     "hours_scored": 163,
+     "hours_scored": 166,
      "days": 8,
-     "mae_M3": 168.7264,
-     "mae_B4b": 210.7123,
-     "mae_da": 235.4908,
-     "skill_vs_trick2": 0.1993,
-     "skill_vs_utility": 0.2835,
-     "cover90": 0.865,
-     "cover50": 0.5276
+     "mae_M3": 168.688,
+     "mae_B4b": 205.553,
+     "mae_da": 229.6867,
+     "skill_vs_trick2": 0.1793,
+     "skill_vs_utility": 0.2656,
+     "cover90": 0.8675,
+     "cover50": 0.5361
     }
    }
   },
@@ -243,50 +243,50 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 110,
+     "hours_scored": 112,
      "days": 7,
-     "mae_M3": 506.99,
-     "mae_B4b": 583.1918,
-     "mae_da": 543.3091,
-     "skill_vs_trick2": 0.1307,
-     "skill_vs_utility": 0.0668,
-     "cover90": 0.9,
-     "cover50": 0.5182
+     "mae_M3": 500.6187,
+     "mae_B4b": 575.7848,
+     "mae_da": 539.2321,
+     "skill_vs_trick2": 0.1305,
+     "skill_vs_utility": 0.0716,
+     "cover90": 0.9018,
+     "cover50": 0.5089
     },
     "all hours": {
-     "hours_scored": 159,
+     "hours_scored": 162,
      "days": 7,
-     "mae_M3": 457.3736,
-     "mae_B4b": 529.8673,
-     "mae_da": 548.5723,
-     "skill_vs_trick2": 0.1368,
-     "skill_vs_utility": 0.1662,
-     "cover90": 0.9119,
-     "cover50": 0.5472
+     "mae_M3": 452.4926,
+     "mae_B4b": 523.4438,
+     "mae_da": 544.2469,
+     "skill_vs_trick2": 0.1355,
+     "skill_vs_utility": 0.1686,
+     "cover90": 0.9136,
+     "cover50": 0.537
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 110,
+     "hours_scored": 112,
      "days": 7,
-     "mae_M3": 506.99,
-     "mae_B4b": 583.1918,
-     "mae_da": 543.3091,
-     "skill_vs_trick2": 0.1307,
-     "skill_vs_utility": 0.0668,
-     "cover90": 0.9,
-     "cover50": 0.5182
+     "mae_M3": 500.6187,
+     "mae_B4b": 575.7848,
+     "mae_da": 539.2321,
+     "skill_vs_trick2": 0.1305,
+     "skill_vs_utility": 0.0716,
+     "cover90": 0.9018,
+     "cover50": 0.5089
     },
     "all hours": {
-     "hours_scored": 159,
+     "hours_scored": 162,
      "days": 7,
-     "mae_M3": 457.3736,
-     "mae_B4b": 529.8673,
-     "mae_da": 548.5723,
-     "skill_vs_trick2": 0.1368,
-     "skill_vs_utility": 0.1662,
-     "cover90": 0.9119,
-     "cover50": 0.5472
+     "mae_M3": 452.4926,
+     "mae_B4b": 523.4438,
+     "mae_da": 544.2469,
+     "skill_vs_trick2": 0.1355,
+     "skill_vs_utility": 0.1686,
+     "cover90": 0.9136,
+     "cover50": 0.537
     }
    }
   },
