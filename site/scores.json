@@ -3,79 +3,79 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 180,
+     "hours_scored": 185,
      "days": 8,
-     "mae_M3": 642.8267,
-     "mae_B4b": 663.7989,
-     "mae_da": 729.4278,
-     "skill_vs_trick2": 0.0316,
-     "skill_vs_utility": 0.1187,
-     "cover90": 0.6,
-     "cover50": 0.2667
+     "mae_M3": 627.2308,
+     "mae_B4b": 647.1086,
+     "mae_da": 721.5514,
+     "skill_vs_trick2": 0.0307,
+     "skill_vs_utility": 0.1307,
+     "cover90": 0.6108,
+     "cover50": 0.2757
     },
     "all hours": {
-     "hours_scored": 265,
+     "hours_scored": 276,
      "days": 8,
-     "mae_M3": 581.3457,
-     "mae_B4b": 611.6106,
-     "mae_da": 644.5849,
-     "skill_vs_trick2": 0.0495,
-     "skill_vs_utility": 0.0981,
-     "cover90": 0.6113,
-     "cover50": 0.2868
+     "mae_M3": 563.2558,
+     "mae_B4b": 589.7087,
+     "mae_da": 636.3514,
+     "skill_vs_trick2": 0.0449,
+     "skill_vs_utility": 0.1149,
+     "cover90": 0.6232,
+     "cover50": 0.2899
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 180,
+     "hours_scored": 185,
      "days": 8,
-     "mae_M3": 642.8267,
-     "mae_B4b": 663.7989,
-     "mae_da": 729.4278,
-     "skill_vs_trick2": 0.0316,
-     "skill_vs_utility": 0.1187,
-     "cover90": 0.6,
-     "cover50": 0.2667
+     "mae_M3": 627.2308,
+     "mae_B4b": 647.1086,
+     "mae_da": 721.5514,
+     "skill_vs_trick2": 0.0307,
+     "skill_vs_utility": 0.1307,
+     "cover90": 0.6108,
+     "cover50": 0.2757
     },
     "all hours": {
-     "hours_scored": 265,
+     "hours_scored": 276,
      "days": 8,
-     "mae_M3": 581.3457,
-     "mae_B4b": 611.6106,
-     "mae_da": 644.5849,
-     "skill_vs_trick2": 0.0495,
-     "skill_vs_utility": 0.0981,
-     "cover90": 0.6113,
-     "cover50": 0.2868
+     "mae_M3": 563.2558,
+     "mae_B4b": 589.7087,
+     "mae_da": 636.3514,
+     "skill_vs_trick2": 0.0449,
+     "skill_vs_utility": 0.1149,
+     "cover90": 0.6232,
+     "cover50": 0.2899
     }
    }
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 30,
-    "days": 7,
+    "issues_scored": 41,
+    "days": 8,
     "high_days": 0,
-    "peak_mae_M5": 521.2433,
-    "peak_mae_trick2": 552.9333,
-    "peak_mae_utility": 481.5333,
-    "peak_cover90": 0.5,
-    "brier": 0.0003,
+    "peak_mae_M5": 456.7488,
+    "peak_mae_trick2": 467.4707,
+    "peak_mae_utility": 511.8293,
+    "peak_cover90": 0.4878,
+    "brier": 0.0166,
     "hits": 0,
     "misses": 0,
-    "false_alarms": 0
+    "false_alarms": 1
    },
    "since_start": {
-    "issues_scored": 30,
-    "days": 7,
+    "issues_scored": 41,
+    "days": 8,
     "high_days": 0,
-    "peak_mae_M5": 521.2433,
-    "peak_mae_trick2": 552.9333,
-    "peak_mae_utility": 481.5333,
-    "peak_cover90": 0.5,
-    "brier": 0.0003,
+    "peak_mae_M5": 456.7488,
+    "peak_mae_trick2": 467.4707,
+    "peak_mae_utility": 511.8293,
+    "peak_cover90": 0.4878,
+    "brier": 0.0166,
     "hits": 0,
     "misses": 0,
-    "false_alarms": 0
+    "false_alarms": 1
    }
   }
  },
@@ -83,78 +83,78 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 186,
+     "hours_scored": 191,
      "days": 8,
-     "mae_M3": 379.95,
-     "mae_B4b": 414.4441,
-     "mae_da": 437.6022,
-     "skill_vs_trick2": 0.0832,
-     "skill_vs_utility": 0.1317,
-     "cover90": 0.8118,
-     "cover50": 0.3011
+     "mae_M3": 390.6058,
+     "mae_B4b": 424.4817,
+     "mae_da": 437.4293,
+     "skill_vs_trick2": 0.0798,
+     "skill_vs_utility": 0.107,
+     "cover90": 0.8063,
+     "cover50": 0.2932
     },
     "all hours": {
-     "hours_scored": 277,
+     "hours_scored": 288,
      "days": 8,
-     "mae_M3": 368.3643,
-     "mae_B4b": 408.3733,
-     "mae_da": 432.3863,
-     "skill_vs_trick2": 0.098,
-     "skill_vs_utility": 0.1481,
-     "cover90": 0.8159,
-     "cover50": 0.296
+     "mae_M3": 382.7552,
+     "mae_B4b": 421.3476,
+     "mae_da": 433.5625,
+     "skill_vs_trick2": 0.0916,
+     "skill_vs_utility": 0.1172,
+     "cover90": 0.8125,
+     "cover50": 0.2847
     }
    },
    "since_start": {
     "1-6 h ahead": {
-     "hours_scored": 186,
+     "hours_scored": 191,
      "days": 8,
-     "mae_M3": 379.95,
-     "mae_B4b": 414.4441,
-     "mae_da": 437.6022,
-     "skill_vs_trick2": 0.0832,
-     "skill_vs_utility": 0.1317,
-     "cover90": 0.8118,
-     "cover50": 0.3011
+     "mae_M3": 390.6058,
+     "mae_B4b": 424.4817,
+     "mae_da": 437.4293,
+     "skill_vs_trick2": 0.0798,
+     "skill_vs_utility": 0.107,
+     "cover90": 0.8063,
+     "cover50": 0.2932
     },
     "all hours": {
-     "hours_scored": 277,
+     "hours_scored": 288,
      "days": 8,
-     "mae_M3": 368.3643,
-     "mae_B4b": 408.3733,
-     "mae_da": 432.3863,
-     "skill_vs_trick2": 0.098,
-     "skill_vs_utility": 0.1481,
-     "cover90": 0.8159,
-     "cover50": 0.296
+     "mae_M3": 382.7552,
+     "mae_B4b": 421.3476,
+     "mae_da": 433.5625,
+     "skill_vs_trick2": 0.0916,
+     "skill_vs_utility": 0.1172,
+     "cover90": 0.8125,
+     "cover50": 0.2847
     }
    }
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 31,
-    "days": 7,
-    "high_days": 0,
-    "peak_mae_M5": 267.8645,
-    "peak_mae_trick2": 306.371,
-    "peak_mae_utility": 371.3548,
-    "peak_cover90": 0.871,
-    "brier": 0.0252,
-    "hits": 0,
-    "misses": 0,
+    "issues_scored": 42,
+    "days": 8,
+    "high_days": 1,
+    "peak_mae_M5": 273.4881,
+    "peak_mae_trick2": 300.4857,
+    "peak_mae_utility": 343.2143,
+    "peak_cover90": 0.8571,
+    "brier": 0.0498,
+    "hits": 6,
+    "misses": 2,
     "false_alarms": 2
    },
    "since_start": {
-    "issues_scored": 31,
-    "days": 7,
-    "high_days": 0,
-    "peak_mae_M5": 267.8645,
-    "peak_mae_trick2": 306.371,
-    "peak_mae_utility": 371.3548,
-    "peak_cover90": 0.871,
-    "brier": 0.0252,
-    "hits": 0,
-    "misses": 0,
+    "issues_scored": 42,
+    "days": 8,
+    "high_days": 1,
+    "peak_mae_M5": 273.4881,
+    "peak_mae_trick2": 300.4857,
+    "peak_mae_utility": 343.2143,
+    "peak_cover90": 0.8571,
+    "brier": 0.0498,
+    "hits": 6,
+    "misses": 2,
     "false_alarms": 2
    }
   }
