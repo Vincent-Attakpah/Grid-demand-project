@@ -1,8 +1,8 @@
 {
- "issue_utc": "2026-12-03T20:17:00+00:00",
- "ran_at_utc": "2026-12-03T20:19:58+00:00",
+ "issue_utc": "2026-12-04T07:17:00+00:00",
+ "ran_at_utc": "2026-12-04T07:54:46+00:00",
  "trained_at": "2026-12-02 15:52:32+00:00",
  "errors": {},
- "new_forecasts": 38,
+ "new_forecasts": 90,
  "already_issued": []
 }
