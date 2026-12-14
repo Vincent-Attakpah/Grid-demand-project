@@ -50,7 +50,7 @@ def _params(api_key: str, bas, types, start: dt.datetime, offset: int):
 
 
 def fetch(now: dt.datetime, *, api_key: str | None = None, bas=DEFAULT_BAS, types=DEFAULT_TYPES,
-          window_hours: int = 72, session=None) -> list[dict]:
+          window_hours: int = 240, session=None, retries: int = 3, timeout: float = 30.0) -> list[dict]:
     """Pull the last `window_hours` hours plus anything stamped later than now (no `end`
     is sent, so forward-dated DF values are included). Returns normalised rows."""
     api_key = (api_key or os.environ.get("EIA_API_KEY") or "").strip()
@@ -61,7 +61,8 @@ def fetch(now: dt.datetime, *, api_key: str | None = None, bas=DEFAULT_BAS, type
     rows: list[dict] = []
     offset = 0
     while True:
-        payload = get_json(session, BASE_URL, _params(api_key, bas, types, start, offset))
+        payload = get_json(session, BASE_URL, _params(api_key, bas, types, start, offset),
+                           retries=retries, timeout=timeout)
         if "response" not in payload:
             raise RuntimeError(f"EIA error: {str(payload)[:300]}")
         resp = payload["response"]

@@ -11,6 +11,10 @@ on:
   workflow_run:
     workflows: [logger]
     types: [completed]
+  # Second chance each hour: GitHub often delays or drops scheduled runs, and a missed hour
+  # cannot be forecast afterwards. A run for an hour already issued writes no new forecasts.
+  schedule:
+    - cron: "47 * * * *"
   workflow_dispatch:
 
 permissions:

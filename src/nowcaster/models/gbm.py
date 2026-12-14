@@ -19,7 +19,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 
-from ..baselines.simple import b4b_fit, b4b_predict
+from ..baselines.simple import BASES
 
 CALENDAR = ["hour", "dow", "month", "holiday", "bridge", "days_to_xmas", "days_to_newyear",
             "xmas_window", "doy_sin1", "doy_cos1", "doy_sin2", "doy_cos2"]
@@ -84,25 +84,32 @@ def m2_predict(fitted, p: pd.DataFrame) -> np.ndarray:
 M3_COLS = BASE + ["da"]
 
 
-def m3_fit(train: pd.DataFrame, wanted: list[str] = M3_COLS):
-    coefs = b4b_fit(train)
+def m3_fit(train: pd.DataFrame, wanted: list[str] = M3_COLS, base: str = "b4b"):
+    base_fit, base_predict = BASES[base]
+    coefs = base_fit(train)
     t = train[train["da_posted"].astype(bool)].dropna(subset=["actual", "da"]).copy()
     if not coefs or len(t) < MIN_ROWS:
         return None
-    t["_base"] = b4b_predict(coefs, t)
+    t["_base"] = base_predict(coefs, t)
     t = t.dropna(subset=["_base"])
     cols = _cols(t, wanted)
-    return coefs, cols, _train(t, cols, (t["actual"] - t["_base"]).to_numpy(float))
+    return coefs, cols, _train(t, cols, (t["actual"] - t["_base"]).to_numpy(float)), base
 
 
 def m3_predict(fitted, p: pd.DataFrame) -> np.ndarray:
     if fitted is None:
         return np.full(len(p), np.nan)
-    coefs, cols, model = fitted
-    base = b4b_predict(coefs, p)
+    coefs, cols, model, *rest = fitted
+    base = BASES[rest[0] if rest else "b4b"][1](coefs, p)
     out = base + model.predict(_X(p, cols))
     return np.where(np.isfinite(base), out, np.nan)
 
+
+# Fresh-inputs variant (docs/decisions.md 2026-12-14): for a BA whose published demand is
+# revised heavily after the first day (SOCO), every input older than ~12 h is wrong at issue
+# time, so the model keeps only the freshest demand inputs and sits on B4 instead of B4b.
+STALE = ["lag24", "e_sameh_prev", "da_err_7d", "da_err_today", "lag168"]
+FRESH_COLS = [c for c in M3_COLS if c not in STALE]
 
 MODELS = {"M2": (m2_fit, m2_predict), "M3": (m3_fit, m3_predict)}
 

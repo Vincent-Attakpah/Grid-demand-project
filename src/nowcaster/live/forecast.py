@@ -46,7 +46,8 @@ def forecast_issue(models: dict, eia_ba: pd.DataFrame, wba: pd.DataFrame, code: 
     p = attach_weather(p, wba)
     out = p[KEEP].copy()
     m3 = models.get("m3")
-    out["B4b"] = b4b_predict(m3[0], p) if m3 else np.nan
+    b4b = models.get("b4b", m3[0] if m3 else None)
+    out["B4b"] = b4b_predict(b4b, p) if b4b else np.nan
     out["M3"] = m3_predict(m3, p)
     q = m4_predict(models.get("m4"), p)
     for k in LEVELS:

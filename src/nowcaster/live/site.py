@@ -179,6 +179,10 @@ def render(cards: list[dict], status: dict) -> str:
                         f'<span class="muted">(90% range {mw(nxt["M4_q05"])} to {mw(nxt["M4_q95"])}; '
                         f'utility forecast {mw(nxt["da"])})</span></p>')
         body.append(chart(c["hours"], c["actual"], c["util"], fc, c["issue_utc"], tz) + LEGEND)
+        if c.get("variant") == "fresh":
+            body.append('<p class="muted">This region revises its published demand heavily during the first '
+                        'week, so here our forecast uses only the freshest numbers (the latest hour and the '
+                        'latest error), not yesterday\'s or last week\'s.</p>')
         body.append(peak_box(c.get("peak")))
         body.append(score_table(c.get("scores", {}), c.get("peak_scores", {})))
         body.append("</section>")

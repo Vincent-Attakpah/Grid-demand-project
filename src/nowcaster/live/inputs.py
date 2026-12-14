@@ -25,7 +25,9 @@ from ..weather.backfill import parse_payload
 from ..weather.client import ENDPOINTS
 from ..weather.weighting import weight_ba
 
-EIA_DAYS = 65          # 60-day error library + a few days for lags
+EIA_DAYS = 14          # longest look-back is a week (lag168, 7-day error mean), and SOCO's
+                       # late corrections arrive within about a week, so the archive keeps
+                       # final values; older actuals come from actuals.csv and the bundle seed
 
 
 def eia_frame(rows: list[dict]) -> pd.DataFrame:
@@ -46,7 +48,8 @@ def eia_frame(rows: list[dict]) -> pd.DataFrame:
 
 
 def fetch_eia(now: dt.datetime, bas, days: int = EIA_DAYS, session=None) -> pd.DataFrame:
-    rows = eia_api.fetch(now, bas=tuple(bas), types=("D", "DF"), window_hours=24 * days, session=session)
+    rows = eia_api.fetch(now, bas=tuple(bas), types=("D", "DF"), window_hours=24 * days, session=session,
+                         retries=5, timeout=60.0)
     return eia_frame(rows)
 
 

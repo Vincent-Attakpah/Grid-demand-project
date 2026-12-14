@@ -122,6 +122,10 @@ def b2_predict(beta, p: pd.DataFrame):
     return np.where(p["wx_temperature_2m"].notna(), out, np.nan)
 
 
+# Bases a residual model can sit on: B4b (Trick 2) by default, B4 (Trick 1) for the
+# fresh-inputs variant, which must not use the same-hour-yesterday error.
+BASES = {"b4b": (b4b_fit, b4b_predict), "b4": (b4_fit, b4_predict)}
+
 BASELINES = {
     "B0": (_nofit, b0_predict),
     "B1": (_nofit, b1_predict),

@@ -141,7 +141,8 @@ def main(argv=None) -> int:
         util = hourly["da"] if hourly is not None else pd.Series(dtype=float)
         cards.append({"code": code, "name": ba.name, "tz": ba.tz, "issue_utc": tau, "hours": hours,
                       "actual": actual, "util": util, "forecast": rows, "peak": pk,
-                      "scores": sc, "peak_scores": ps, "error": errors.get(code)})
+                      "scores": sc, "peak_scores": ps, "error": errors.get(code),
+                      "variant": models.get("variant", "M3")})
 
     stamp = tau.strftime("%Y-%m-%d")
     if new_rows:

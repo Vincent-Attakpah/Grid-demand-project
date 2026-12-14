@@ -124,7 +124,7 @@ def test_one_source_failing_does_not_stop_other(tmp_path):
 def test_index_prunes_old_keys(tmp_path):
     series = {("SOCO", "D", per(NOW - dt.timedelta(hours=1))): 1.0}
     _run(tmp_path, series, NOW)
-    _run(tmp_path, {}, NOW + dt.timedelta(days=10))
+    _run(tmp_path, {}, NOW + dt.timedelta(days=12))
     idx = json.loads((tmp_path / "state" / "index.json").read_text())
     assert idx["eia"] == {}
 

@@ -79,3 +79,31 @@ are the honest ones. A clean FPL backtest needs as-of DF history, which only the
   values forward) and FPL's DA (revision above).
 * The API's demand (D) equals bulk adjusted demand (identical for SOCO/TVA/FPL, DUK within
   3 MW). The bulk "imputed" flag is not in the API, so live hours are not filtered for it.
+
+## 2026-12-14 — Published EIA-930 data are revised; the backtest overstates real-time skill
+
+Measured from the logger (Nov 19 - Dec 13) against freshly downloaded bulk files:
+
+* Demand (D) is revised after first posting for 84-89% of hours in SOCO, TVA, DUK and FPL.
+  DUK, TVA and FPL settle within 12-24 h. SOCO does not: its first post is about 240 MW from
+  the final value, a revision appearing 12-80 h later is about 1,000 MW off, and about a week
+  later the final value returns close to the first post.
+* SOCO's day-ahead forecast (DF) is replaced in the bulk files after the fact: as posted it
+  missed actual demand by 444 MW on average, the bulk version by 221 MW (they differ by 417 MW).
+  DUK and TVA bulk DF equal what was posted; FPL differs only by its mid-afternoon revision.
+* The backtest used final values for every input and for the DA, so it overstates how good
+  any forecast built on recent demand is. Replay of hourly issues Nov 23 - Dec 1 (models fit
+  before Nov 19; 1-6 h ahead; scored on final demand), MAE in MW, final data vs data as seen:
+  SOCO M3 70 vs 540, DA 269 vs 412; TVA M3 391 vs 459, DA 456; DUK M3 275 vs 302, DA 381;
+  FPL M3 396 vs 382, DA 508-513. FPL and DUK keep a real gain, TVA's disappears, SOCO's
+  reverses. The SOCO backtest results (and all comparisons with its DA) are not reliable.
+* Live interim fix for SOCO: a fresh-inputs variant (M3 without lag24, e_sameh_prev,
+  da_err_7d, da_err_today, lag168, on B4 instead of B4b; same for the M4 ranges). Replay:
+  261 MW vs DA 412, B4 339, M3 540; best on 8 of 9 days. It was chosen after seeing the
+  revision pattern, not tuned on these days, but the replay is short; treat it as interim.
+* The logger now re-pulls 10 days of EIA data per run (was 3), so revisions that arrive later
+  are recorded. A proper fix is to train on data as it was first published; that needs months
+  of logged versions, so it is a 2027 task.
+* Reliability: the live forecaster now downloads 14 days of EIA data (was 65; older values
+  come from actuals.csv), with 5 retries and a 60 s timeout, and has its own :47 start each
+  hour in addition to starting after every logger run.

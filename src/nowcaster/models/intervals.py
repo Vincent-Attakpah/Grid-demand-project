@@ -20,7 +20,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 
-from ..baselines.simple import b4b_fit, b4b_predict
+from ..baselines.simple import BASES, b4b_fit, b4b_predict
 from .gbm import M3_COLS, _cols, _X
 
 LEVELS = {"q05": 0.05, "q25": 0.25, "q50": 0.50, "q75": 0.75, "q95": 0.95}
@@ -46,9 +46,9 @@ def _empty(n: int) -> pd.DataFrame:
     return pd.DataFrame({k: np.full(n, np.nan) for k in LEVELS})
 
 
-def _posted(train: pd.DataFrame, coefs) -> pd.DataFrame:
+def _posted(train: pd.DataFrame, coefs, base_predict=b4b_predict) -> pd.DataFrame:
     t = train[train["da_posted"].astype(bool)].dropna(subset=["actual", "da"]).copy()
-    t["_base"] = b4b_predict(coefs, t)
+    t["_base"] = base_predict(coefs, t)
     return t.dropna(subset=["_base"])
 
 
@@ -68,14 +68,15 @@ def conformal_shift(y, lo, hi, miss: float) -> float:
 
 
 # ---- M4 --------------------------------------------------------------------------
-def m4_fit(train: pd.DataFrame):
-    coefs = b4b_fit(train)
+def m4_fit(train: pd.DataFrame, base: str = "b4b", wanted: list[str] = M3_COLS):
+    base_fit, base_predict = BASES[base]
+    coefs = base_fit(train)
     if not coefs:
         return None
-    t = _posted(train, coefs)
+    t = _posted(train, coefs, base_predict)
     if len(t) < MIN_ROWS:
         return None
-    cols = _cols(t, M3_COLS)
+    cols = _cols(t, wanted)
     tt = pd.DatetimeIndex(t["target_utc"])
     cal_days = min(CAL_DAYS, (tt.max() - tt.min()).days / 4)   # short windows (tests) keep 3/4 to fit
     cal = np.asarray(tt > tt.max() - pd.Timedelta(days=cal_days))
@@ -93,14 +94,14 @@ def m4_fit(train: pd.DataFrame):
             m = bc == b
             shifts[(cov, b)] = conformal_shift(r[cal][m], qc[lo].to_numpy()[m], qc[hi].to_numpy()[m],
                                                1 - cov) if m.sum() >= 50 else 0.0
-    return coefs, cols, models, shifts
+    return coefs, cols, models, shifts, base
 
 
 def m4_predict(fitted, p: pd.DataFrame) -> pd.DataFrame:
     if fitted is None:
         return _empty(len(p))
-    coefs, cols, models, shifts = fitted
-    base = b4b_predict(coefs, p)
+    coefs, cols, models, shifts, *rest = fitted
+    base = BASES[rest[0] if rest else "b4b"][1](coefs, p)
     q = _sort(pd.DataFrame({k: m.predict(_X(p, cols)) for k, m in models.items()}))
     b = _bucket(p["horizon"].to_numpy())
     for cov, (lo, hi) in PAIRS.items():

@@ -1,6 +1,6 @@
 """One logger run: `python -m nowcaster.logger.run [--data-root DIR]`.
 
-Overlapping-window design: every run re-pulls the full window (EIA: last 72 h plus
+Overlapping-window design: every run re-pulls the full window (EIA: last 10 days plus
 forward-dated values; Open-Meteo: past 1 day + next 2 days) and appends only rows whose
 value differs from the latest value already logged for that key. So
   * an identical re-pull writes nothing,
@@ -46,7 +46,7 @@ from .common import append_jsonl, floor_hour, iso, parse_iso, utcnow, write_json
 
 # Keys older than this (relative to now) are dropped from the index: they fall outside
 # every future pull window, so they can never be re-fetched.
-RETENTION_HOURS = {"eia": 24 * 5, "openmeteo": 48}
+RETENTION_HOURS = {"eia": 24 * 11, "openmeteo": 48}
 
 
 class Index:

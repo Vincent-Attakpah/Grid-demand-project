@@ -41,3 +41,22 @@ def test_models_accurate_on_synthetic():
     out = rolling_origin(_panel(), MODELS, "2025-02-01", "2025-03-01")
     err = (out["M2"] - out["actual"]).abs().mean()
     assert err < 1500        # signal amplitude 3000 MW, noise 300
+
+
+def test_fresh_variant_ignores_stale_inputs():
+    """The fresh-inputs model must give identical forecasts when every stale input changes."""
+    from nowcaster.models.gbm import FRESH_COLS, STALE, m3_fit, m3_predict
+    from nowcaster.models.intervals import m4_fit, m4_predict
+    p = _panel()
+    t = pd.DatetimeIndex(p["target_utc"])
+    cut = t.min() + (t.max() - t.min()) * 0.8
+    train, test = p[t < cut], p[(t >= cut) & p["da_posted"]].copy()
+    m3, m4 = m3_fit(train, FRESH_COLS, "b4"), m4_fit(train, "b4", FRESH_COLS)
+    assert not set(m3[1]) & set(STALE) and m3[3] == "b4"
+    base3, base4 = m3_predict(m3, test), m4_predict(m4, test)
+    pert = test.copy()
+    for c in STALE:
+        pert[c] = pert[c] * 3 + 1000
+    np.testing.assert_allclose(m3_predict(m3, pert), base3)
+    pd.testing.assert_frame_equal(m4_predict(m4, pert), base4)
+    assert np.isfinite(base3).mean() > 0.9

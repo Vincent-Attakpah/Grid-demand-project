@@ -5,7 +5,9 @@
 
 Same rule as the backtest: models are fit on every row whose label was published before
 the refit (target + 3 h < cutoff), from FULL_WEATHER_START. The bundle holds, per BA:
-  m3, m4      fitted M3 (with its B4b coefficients) and M4 range models
+  m3, m4      fitted M3 and M4 range models (the fresh-inputs variant for BAs in
+              FRESH_BAS, whose published demand is revised heavily after posting)
+  b4b         Trick 2 coefficients (the benchmark shown next to our forecast)
   seed        the last SEED_DAYS days of backtest forecasts (M3, B4b, DA, actual) so the
               peak ensembles have a 60-day error library and a 90-day stretch window from
               the first live hour; live history replaces it as it accumulates
@@ -26,10 +28,12 @@ import pandas as pd
 from ..config import REPO_ROOT, data_dir, lag_settings, load_bas
 from ..features.build import FULL_WEATHER_START, load_eia, load_panel, panel_path
 from ..features.panel import clean_hourly, op_day
-from ..models.gbm import m3_fit
+from ..baselines.simple import b4b_fit
+from ..models.gbm import FRESH_COLS, M3_COLS, m3_fit
 from ..models.intervals import m4_fit
 
 SEED_DAYS = 160
+FRESH_BAS = {"SOCO"}      # docs/decisions.md 2026-12-14
 SEED_COLS = ["ba", "issue_utc", "target_utc", "op_day", "horizon", "da_posted", "da", "B4b", "M3", "actual"]
 RELEASE_TAG = "live-models"
 BUNDLE_NAME = "bundle.pkl.gz"
@@ -52,7 +56,10 @@ def train_ba(code: str, tz: str, eia: pd.DataFrame, cutoff: pd.Timestamp) -> dic
     train = p[(t + lag < cutoff) & (t >= pd.Timestamp(FULL_WEATHER_START, tz="UTC"))]
     seed = pd.read_parquet(data_dir() / "backtest" / f"pred_{code}.parquet", columns=SEED_COLS)
     seed = seed[pd.to_datetime(seed["op_day"]) >= pd.to_datetime(seed["op_day"]).max() - pd.Timedelta(days=SEED_DAYS)]
-    return {"m3": m3_fit(train), "m4": m4_fit(train), "seed": seed.reset_index(drop=True),
+    fresh = code in FRESH_BAS
+    cols, base = (FRESH_COLS, "b4") if fresh else (M3_COLS, "b4b")
+    return {"m3": m3_fit(train, cols, base), "m4": m4_fit(train, base, cols), "b4b": b4b_fit(train),
+            "variant": "fresh" if fresh else "M3", "seed": seed.reset_index(drop=True),
             "daily_peaks": daily_peaks(eia, code, tz), "train_rows": len(train),
             "label_through": str(t[t + lag < cutoff].max())}
 
