@@ -107,3 +107,12 @@ Measured from the logger (Nov 19 - Dec 13) against freshly downloaded bulk files
 * Reliability: the live forecaster now downloads 14 days of EIA data (was 65; older values
   come from actuals.csv), with 5 retries and a 60 s timeout, and has its own :47 start each
   hour in addition to starting after every logger run.
+
+## 2026-12-16 — Hourly trigger from cron-job.org
+
+GitHub's own schedule fired only a few times a day for this repo, so most hourly forecasts
+were missing whenever the laptop was off. cron-job.org now POSTs a workflow_dispatch for
+logger.yml at :17 every hour (fine-grained token: this repo only, Actions read/write, held in
+cron-job.org only); forecast.yml follows each logger run. The laptop task and both GitHub
+schedules stay as backups; duplicate runs are harmless. The token expires after a year:
+renew it and update the cron-job.org Authorization header before then.
