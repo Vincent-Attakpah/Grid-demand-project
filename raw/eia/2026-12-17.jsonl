@@ -1,0 +1,2 @@
+{"ba":"ERCO","type":"D","period_utc":"2026-12-16T23:00:00Z","value":51099.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-17T00:17:19Z","sched_hour_utc":"2026-12-17T00:00:00Z","run_id":"49939811971"}
+{"ba":"SOCO","type":"D","period_utc":"2026-12-16T23:00:00Z","value":29818.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-17T00:17:19Z","sched_hour_utc":"2026-12-17T00:00:00Z","run_id":"49939811971"}
