@@ -1,13 +1,8 @@
 {
  "issue_utc": "2026-12-20T15:17:00+00:00",
- "ran_at_utc": "2026-12-20T15:18:38+00:00",
+ "ran_at_utc": "2026-12-20T16:08:32+00:00",
  "trained_at": "2026-12-14 15:31:27+00:00",
- "errors": {
-  "SOCO": "HTTPError: HTTP 429: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
-  "TVA": "HTTPError: HTTP 429: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
-  "DUK": "HTTPError: HTTP 429: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
-  "FPL": "HTTPError: HTTP 429: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
- },
- "new_forecasts": 0,
+ "errors": {},
+ "new_forecasts": 58,
  "already_issued": []
 }
