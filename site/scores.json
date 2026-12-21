@@ -245,48 +245,48 @@
     "1-6 h ahead": {
      "hours_scored": 717,
      "days": 27,
-     "mae_M3": 450.2707,
-     "mae_B4b": 518.8522,
-     "mae_da": 593.2092,
-     "skill_vs_trick2": 0.1322,
-     "skill_vs_utility": 0.241,
+     "mae_M3": 450.6222,
+     "mae_B4b": 519.2036,
+     "mae_da": 593.5607,
+     "skill_vs_trick2": 0.1321,
+     "skill_vs_utility": 0.2408,
      "cover90": 0.8689,
-     "cover50": 0.5077
+     "cover50": 0.5063
     },
     "all hours": {
      "hours_scored": 1088,
      "days": 27,
-     "mae_M3": 440.3244,
-     "mae_B4b": 505.025,
-     "mae_da": 621.6737,
-     "skill_vs_trick2": 0.1281,
-     "skill_vs_utility": 0.2917,
+     "mae_M3": 440.6719,
+     "mae_B4b": 505.3724,
+     "mae_da": 622.0211,
+     "skill_vs_trick2": 0.128,
+     "skill_vs_utility": 0.2915,
      "cover90": 0.8529,
-     "cover50": 0.4816
+     "cover50": 0.4807
     }
    },
    "since_start": {
     "1-6 h ahead": {
      "hours_scored": 723,
      "days": 27,
-     "mae_M3": 449.9224,
-     "mae_B4b": 517.8784,
-     "mae_da": 591.7939,
-     "skill_vs_trick2": 0.1312,
-     "skill_vs_utility": 0.2397,
+     "mae_M3": 450.271,
+     "mae_B4b": 518.227,
+     "mae_da": 592.1425,
+     "skill_vs_trick2": 0.1311,
+     "skill_vs_utility": 0.2396,
      "cover90": 0.87,
-     "cover50": 0.509
+     "cover50": 0.5076
     },
     "all hours": {
      "hours_scored": 1102,
      "days": 27,
-     "mae_M3": 438.7027,
-     "mae_B4b": 503.0412,
-     "mae_da": 620.5417,
-     "skill_vs_trick2": 0.1279,
-     "skill_vs_utility": 0.293,
+     "mae_M3": 439.0457,
+     "mae_B4b": 503.3842,
+     "mae_da": 620.8848,
+     "skill_vs_trick2": 0.1278,
+     "skill_vs_utility": 0.2929,
      "cover90": 0.8548,
-     "cover50": 0.4846
+     "cover50": 0.4837
     }
    }
   },
@@ -295,9 +295,9 @@
     "issues_scored": 148,
     "days": 27,
     "high_days": 11,
-    "peak_mae_M5": 459.6176,
-    "peak_mae_trick2": 545.3797,
-    "peak_mae_utility": 634.1689,
+    "peak_mae_M5": 461.8878,
+    "peak_mae_trick2": 547.65,
+    "peak_mae_utility": 636.4392,
     "peak_cover90": 0.8108,
     "brier": 0.0141,
     "hits": 33,
@@ -308,9 +308,9 @@
     "issues_scored": 149,
     "days": 27,
     "high_days": 11,
-    "peak_mae_M5": 462.2349,
-    "peak_mae_trick2": 545.8188,
-    "peak_mae_utility": 634.0872,
+    "peak_mae_M5": 464.4899,
+    "peak_mae_trick2": 548.0738,
+    "peak_mae_utility": 636.3423,
     "peak_cover90": 0.8121,
     "brier": 0.014,
     "hits": 33,
