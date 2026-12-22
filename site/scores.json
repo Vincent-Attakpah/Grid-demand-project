@@ -3,26 +3,26 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 830,
+     "hours_scored": 824,
      "days": 27,
-     "mae_M3": 1113.4495,
-     "mae_B4b": 876.0651,
-     "mae_da": 1050.3795,
-     "skill_vs_trick2": -0.271,
-     "skill_vs_utility": -0.06,
-     "cover90": 0.5072,
-     "cover50": 0.2554
+     "mae_M3": 1119.4324,
+     "mae_B4b": 880.3996,
+     "mae_da": 1055.3034,
+     "skill_vs_trick2": -0.2715,
+     "skill_vs_utility": -0.0608,
+     "cover90": 0.5049,
+     "cover50": 0.2573
     },
     "all hours": {
-     "hours_scored": 1319,
+     "hours_scored": 1304,
      "days": 27,
-     "mae_M3": 1001.1744,
-     "mae_B4b": 851.7939,
-     "mae_da": 917.1645,
-     "skill_vs_trick2": -0.1754,
-     "skill_vs_utility": -0.0916,
-     "cover90": 0.5413,
-     "cover50": 0.2752
+     "mae_M3": 1009.2421,
+     "mae_B4b": 857.9679,
+     "mae_da": 923.944,
+     "skill_vs_trick2": -0.1763,
+     "skill_vs_utility": -0.0923,
+     "cover90": 0.5399,
+     "cover50": 0.2753
     }
    },
    "since_start": {
@@ -52,13 +52,13 @@
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 169,
+    "issues_scored": 168,
     "days": 27,
     "high_days": 0,
-    "peak_mae_M5": 685.2266,
-    "peak_mae_trick2": 659.0817,
-    "peak_mae_utility": 745.3728,
-    "peak_cover90": 0.5858,
+    "peak_mae_M5": 688.4417,
+    "peak_mae_trick2": 662.9327,
+    "peak_mae_utility": 749.0476,
+    "peak_cover90": 0.5833,
     "brier": 0.004,
     "hits": 0,
     "misses": 0,
@@ -83,26 +83,26 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 836,
+     "hours_scored": 830,
      "days": 27,
-     "mae_M3": 402.8554,
-     "mae_B4b": 445.9545,
-     "mae_da": 591.8301,
-     "skill_vs_trick2": 0.0966,
-     "skill_vs_utility": 0.3193,
-     "cover90": 0.8266,
-     "cover50": 0.3684
+     "mae_M3": 403.7958,
+     "mae_B4b": 446.8648,
+     "mae_da": 594.041,
+     "skill_vs_trick2": 0.0964,
+     "skill_vs_utility": 0.3203,
+     "cover90": 0.8253,
+     "cover50": 0.3699
     },
     "all hours": {
-     "hours_scored": 1336,
+     "hours_scored": 1321,
      "days": 27,
-     "mae_M3": 394.7659,
-     "mae_B4b": 439.0433,
-     "mae_da": 583.5382,
-     "skill_vs_trick2": 0.1008,
-     "skill_vs_utility": 0.3235,
-     "cover90": 0.8129,
-     "cover50": 0.3937
+     "mae_M3": 396.6336,
+     "mae_B4b": 441.0598,
+     "mae_da": 587.3989,
+     "skill_vs_trick2": 0.1007,
+     "skill_vs_utility": 0.3248,
+     "cover90": 0.8115,
+     "cover50": 0.3936
     }
    },
    "since_start": {
@@ -132,14 +132,14 @@
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 170,
+    "issues_scored": 169,
     "days": 27,
     "high_days": 1,
-    "peak_mae_M5": 300.48,
-    "peak_mae_trick2": 335.0571,
-    "peak_mae_utility": 530.6118,
-    "peak_cover90": 0.7882,
-    "brier": 0.0123,
+    "peak_mae_M5": 301.916,
+    "peak_mae_trick2": 336.4574,
+    "peak_mae_utility": 533.5207,
+    "peak_cover90": 0.787,
+    "brier": 0.0124,
     "hits": 6,
     "misses": 2,
     "false_alarms": 2
@@ -163,26 +163,26 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 770,
+     "hours_scored": 764,
      "days": 28,
-     "mae_M3": 225.9066,
-     "mae_B4b": 283.4178,
-     "mae_da": 316.474,
-     "skill_vs_trick2": 0.2029,
-     "skill_vs_utility": 0.2862,
-     "cover90": 0.8727,
-     "cover50": 0.3883
+     "mae_M3": 226.6351,
+     "mae_B4b": 283.4096,
+     "mae_da": 316.6073,
+     "skill_vs_trick2": 0.2003,
+     "skill_vs_utility": 0.2842,
+     "cover90": 0.8717,
+     "cover50": 0.3835
     },
     "all hours": {
-     "hours_scored": 1170,
+     "hours_scored": 1156,
      "days": 28,
-     "mae_M3": 211.4468,
-     "mae_B4b": 281.1271,
-     "mae_da": 312.0248,
-     "skill_vs_trick2": 0.2479,
-     "skill_vs_utility": 0.3223,
-     "cover90": 0.888,
-     "cover50": 0.4368
+     "mae_M3": 212.699,
+     "mae_B4b": 282.331,
+     "mae_da": 313.5467,
+     "skill_vs_trick2": 0.2466,
+     "skill_vs_utility": 0.3216,
+     "cover90": 0.8867,
+     "cover50": 0.4317
     }
    },
    "since_start": {
@@ -212,13 +212,13 @@
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 159,
+    "issues_scored": 158,
     "days": 28,
     "high_days": 0,
-    "peak_mae_M5": 183.6182,
-    "peak_mae_trick2": 241.8453,
-    "peak_mae_utility": 306.1572,
-    "peak_cover90": 0.805,
+    "peak_mae_M5": 184.4367,
+    "peak_mae_trick2": 243.2829,
+    "peak_mae_utility": 307.9684,
+    "peak_cover90": 0.8038,
     "brier": 0.0,
     "hits": 0,
     "misses": 0,
@@ -243,26 +243,26 @@
   "hourly": {
    "last_30_days": {
     "1-6 h ahead": {
-     "hours_scored": 771,
+     "hours_scored": 765,
      "days": 27,
-     "mae_M3": 472.641,
-     "mae_B4b": 521.2777,
-     "mae_da": 583.6252,
-     "skill_vs_trick2": 0.0933,
-     "skill_vs_utility": 0.1902,
-     "cover90": 0.8534,
-     "cover50": 0.4864
+     "mae_M3": 468.7837,
+     "mae_B4b": 517.8076,
+     "mae_da": 582.8392,
+     "skill_vs_trick2": 0.0947,
+     "skill_vs_utility": 0.1957,
+     "cover90": 0.8549,
+     "cover50": 0.4902
     },
     "all hours": {
-     "hours_scored": 1171,
+     "hours_scored": 1157,
      "days": 27,
-     "mae_M3": 454.2139,
-     "mae_B4b": 501.3256,
-     "mae_da": 604.4184,
-     "skill_vs_trick2": 0.094,
-     "skill_vs_utility": 0.2485,
-     "cover90": 0.8471,
-     "cover50": 0.4611
+     "mae_M3": 452.9928,
+     "mae_B4b": 501.031,
+     "mae_da": 604.6162,
+     "skill_vs_trick2": 0.0959,
+     "skill_vs_utility": 0.2508,
+     "cover90": 0.847,
+     "cover50": 0.4615
     }
    },
    "since_start": {
@@ -292,14 +292,14 @@
   },
   "peaks": {
    "last_30_days": {
-    "issues_scored": 159,
+    "issues_scored": 158,
     "days": 27,
     "high_days": 11,
-    "peak_mae_M5": 474.6491,
-    "peak_mae_trick2": 524.3937,
-    "peak_mae_utility": 593.3836,
-    "peak_cover90": 0.7862,
-    "brier": 0.0131,
+    "peak_mae_M5": 473.7247,
+    "peak_mae_trick2": 521.8665,
+    "peak_mae_utility": 592.8987,
+    "peak_cover90": 0.7848,
+    "brier": 0.0132,
     "hits": 33,
     "misses": 1,
     "false_alarms": 1
