@@ -36,3 +36,4 @@
 {"ba":"FPL","type":"D","period_utc":"2026-12-22T03:00:00Z","value":14367.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-22T03:55:06Z","sched_hour_utc":"2026-12-22T03:00:00Z","run_id":"50967267173"}
 {"ba":"SOCO","type":"D","period_utc":"2026-12-22T03:00:00Z","value":29446.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-22T03:55:06Z","sched_hour_utc":"2026-12-22T03:00:00Z","run_id":"50967267173"}
 {"ba":"TVA","type":"D","period_utc":"2026-12-22T03:00:00Z","value":20473.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-22T03:55:06Z","sched_hour_utc":"2026-12-22T03:00:00Z","run_id":"50967267173"}
+{"ba":"SOCO","type":"D","period_utc":"2026-12-22T03:00:00Z","value":29057.0,"units":"megawatthours","is_future":false,"src":"eia","retrieved_at_utc":"2026-12-22T04:17:20Z","sched_hour_utc":"2026-12-22T04:00:00Z","run_id":"50970615078"}
