@@ -1,10 +1,12 @@
 {
  "issue_utc": "2026-12-23T00:17:00+00:00",
- "ran_at_utc": "2026-12-23T00:21:02+00:00",
+ "ran_at_utc": "2026-12-23T00:29:46+00:00",
  "trained_at": "2026-12-14 15:31:27+00:00",
- "errors": {
-  "SOCO": "ReadTimeout: HTTPSConnectionPool(host='previous-runs-api.open-meteo.com', port=443): Read timed out. (read timeout=30.0)"
- },
- "new_forecasts": 16,
- "already_issued": []
+ "errors": {},
+ "new_forecasts": 6,
+ "already_issued": [
+  "DUK",
+  "FPL",
+  "TVA"
+ ]
 }
